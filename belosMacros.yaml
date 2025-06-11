@@ -1,0 +1,10 @@
+menu: rofi -dmenu
+
+---
+
+macro-config : kitty -e nvim /home/belo/.config/belosMacros.yaml
+minecraft : $($HOME/.mmc/MultiMC)
+books: mupdf $HOME/Books/$(ls $HOME/Books | dmenu -l $(ls -1q $HOME/Books | wc -l))
+bookmarks: kitty -e nvim $HOME/Notes/bookmark.md
+screenshot: magick import $HOME/Images/Screenshots/screenie_`date "+%F_%-Hh-%Mm-%-Ss"`.jpg
+workspace: textEditor="kitty -e nvim" menu="rofi -dmenu" $HOME/.local/scripts/workspace-launcher.sh

@@ -10,7 +10,3 @@ pull () {
         cp -ur $conf .
     done
 }
-
-push () {
-    echo "yelllo"
-}
